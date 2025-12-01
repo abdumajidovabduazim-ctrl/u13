@@ -1,0 +1,8 @@
+Model: Xiaomi Redmi 9 | Holat: Yangi | Suggested: $120 | UserPrice: 500.0 | Info: hhashioahs
+Model: iPhone 13 | Holat: Yangi | Suggested: $650 | UserPrice: None | Info: -
+Model: iPhone 13 | Holat: O'rtacha | Suggested: $488 | UserPrice: 300.0 | Info: ideal
+Model: iPhone 13 | Holat: Yaxshi | Suggested: $585 | UserPrice: 400.0 | Info: ideal
+Model: iPhone 13 | Holat: Yaxshi | Suggested: $585 | UserPrice: 450.0 | Info: idela kaorbn
+Model: iPhone 13 | Holat: Yangi | Suggested: $650 | UserPrice: None | Info: -
+Model: iPhone 13 | Holat: Yangi | Suggested: $650 | UserPrice: 450.0 | Info: karobka yoq
+Model: nokia 1 | Holat: Yaxshi | Suggested: Bazada yo'q — iltimos o'zingiz narx kiriting | UserPrice: 200.0 | Info: ideal

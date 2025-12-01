@@ -1,0 +1,5 @@
+John Smith - 100
+Emily Johnson - 105
+Michael Brown - 93
+Sarah Davis - 107
+David Wilson - 84
